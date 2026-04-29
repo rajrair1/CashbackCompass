@@ -1,0 +1,35 @@
+# Android / Gradle build outputs (any module)
+**/build/
+
+# Gradle
+.gradle/
+
+# Secrets & machine-local SDK path (never commit real keys or paths from your machine)
+local.properties
+
+# Local-only Gradle overrides (optional)
+gradle.properties.local
+
+# IntelliJ / Android Studio — personal UI & plugins (Copilot, run targets, caches)
+.idea/
+*.iml
+
+# Cursor / editors (ignore if added later)
+.cursor/
+
+# Kotlin
+.kotlin/
+
+# OS
+.DS_Store
+
+# NDK / CMake
+.cxx/
+.externalNativeBuild/
+
+# Signing (if you ever add release keystore)
+*.jks
+*.keystore
+
+# Captures & misc
+captures/

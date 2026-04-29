@@ -1,0 +1,5 @@
+# Rename/copy to local.properties next to settings.gradle.kts (that file stays untracked).
+# Android Studio usually creates local.properties with sdk.dir; add the key line below.
+
+sdk.dir=/path/to/Android/sdk
+GOOGLE_MAPS_API_KEY=PASTE_YOUR_KEY_HERE
